@@ -321,16 +321,7 @@ Catch me at these upcoming events! I'd love to connect and discuss the latest in
          <th style="width: 120px">Location</th>
       </tr>
    </thead>
-   <tbody>     
-     <tr>
-       <td>AI Agents Conference</td>
-       <td>
-          <a href="https://aiagentsconference.live/speaker/nanddeep-nachan"
-             >Agents Without Borders: Cross-Platform Agent Communication with A2A</a>
-       </td>
-       <td>30 November, 2026 at 8:15 PM IST</td>
-       <td><span class="location-badge location-online">Online</span></td>
-     </tr>
+   <tbody>
      <tr>
        <td>Microsoft Global AI & Analytics Community Conference 5</td>
        <td>
@@ -379,6 +370,16 @@ A comprehensive list of all conferences, user groups, and community events where
       </tr>
    </thead>
    <tbody>
+     <tr>
+       <td><span class="event-number">240</span></td>
+       <td>AI Agents Conference</td>
+       <td>
+          <a href="https://aiagentsconference.live/speaker/nanddeep-nachan"
+             >Agents Without Borders: Cross-Platform Agent Communication with A2A</a>
+       </td>
+       <td>30 November, 2026</td>
+       <td><span class="location-badge location-online">Online</span></td>
+     </tr>
      <tr>
          <td><span class="event-number">239</span></td>
          <td>Microsoft 365 Live 2026</td>
@@ -3316,6 +3317,10 @@ Featured on various podcasts discussing Microsoft technologies, community contri
    <div class="podcast-content">
       <div class="podcast-show">ChAI, Community & Code</div>
       <div class="podcast-topic">Show with Aroh Shukla</div>
+         <a
+            href="https://www.linkedin.com/pulse/ai-provides-capability-humans-provide-direction-aroh-shukla-vwnrc/"
+            >Beyond Technology with Microsoft MVP Duo Nanddeep & Smita Nachan</a
+         >     
    </div>
    <div class="podcast-date">14 November, 2026</div>
 </div>
