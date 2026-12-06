@@ -292,7 +292,7 @@ I am passionate about sharing knowledge and connecting with the tech community t
     <span class="stat-label">Years Speaking</span>
   </div>
   <div class="stat-item">
-    <span class="stat-number">230+</span>
+    <span class="stat-number">240+</span>
     <span class="stat-label">Speaking Sessions</span>
   </div>
   <div class="stat-item">
@@ -323,12 +323,12 @@ Catch me at these upcoming events! I'd love to connect and discuss the latest in
    </thead>
    <tbody>
      <tr>
-       <td>Microsoft Global AI & Analytics Community Conference 5</td>
+       <td>Global AI Nights - Auckland</td>
        <td>
-          <a href="https://techmilap.com/explore/6ad09e811ba1eb3a3c9827d0"
-             >Unlocking Enterprise Intelligence with Microsoft IQ and Foundry Agents</a>
+          <a href="https://globalai.community/e/ig1sduf0"
+             >Cross-Platform Agent Communication with A2A</a>
        </td>
-       <td>06 December, 2026</td>
+       <td>09 December, 2026</td>
        <td><span class="location-badge location-online">Online</span></td>
      </tr>
      <tr>
@@ -370,6 +370,16 @@ A comprehensive list of all conferences, user groups, and community events where
       </tr>
    </thead>
    <tbody>
+     <tr>
+       <td><span class="event-number">241</span></td>
+       <td>Microsoft Global AI & Analytics Community Conference 5</td>
+       <td>
+          <a href="https://techmilap.com/explore/6ad09e811ba1eb3a3c9827d0"
+             >Unlocking Enterprise Intelligence with Microsoft IQ and Foundry Agents</a>
+       </td>
+       <td>06 December, 2026</td>
+       <td><span class="location-badge location-online">Online</span></td>
+     </tr>
      <tr>
        <td><span class="event-number">240</span></td>
        <td>AI Agents Conference</td>
