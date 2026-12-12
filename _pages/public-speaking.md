@@ -321,25 +321,7 @@ Catch me at these upcoming events! I'd love to connect and discuss the latest in
          <th style="width: 120px">Location</th>
       </tr>
    </thead>
-   <tbody>
-     <tr>
-       <td>Global AI Nights - Auckland</td>
-       <td>
-          <a href="https://globalai.community/e/ig1sduf0"
-             >Cross-Platform Agent Communication with A2A</a>
-       </td>
-       <td>09 December, 2026</td>
-       <td><span class="location-badge location-online">Online</span></td>
-     </tr>
-     <tr>
-       <td>Pune DevCon 2026</td>
-       <td>
-          <a href="https://www.puneusergroup.org/events/devcon2026/#agenda"
-             >Unlock the Power of AI & Agents in SharePoint</a>
-       </td>
-       <td>12 December, 2026</td>
-       <td><span class="location-badge location-online">Online</span></td>
-     </tr>
+   <tbody>     
      <tr>
          <td>M365 Con 27 - The Microsoft Community Convention</td>
          <td>
@@ -370,6 +352,26 @@ A comprehensive list of all conferences, user groups, and community events where
       </tr>
    </thead>
    <tbody>
+     <tr>
+       <td><span class="event-number">243</span></td>
+       <td>Pune DevCon 2026</td>
+       <td>
+          <a href="https://www.puneusergroup.org/events/devcon2026/#agenda"
+             >Unlock the Power of AI & Agents in SharePoint</a>
+       </td>
+       <td>12 December, 2026</td>
+       <td><span class="location-badge location-inperson">Pune, India</span></td>
+     </tr>
+     <tr>
+       <td><span class="event-number">242</span></td>
+       <td>Global AI Nights - Auckland</td>
+       <td>
+          <a href="https://globalai.community/e/ig1sduf0"
+             >Cross-Platform Agent Communication with A2A</a>
+       </td>
+       <td>09 December, 2026</td>
+       <td><span class="location-badge location-online">Online</span></td>
+     </tr>     
      <tr>
        <td><span class="event-number">241</span></td>
        <td>Microsoft Global AI & Analytics Community Conference 5</td>
