@@ -321,8 +321,17 @@ Catch me at these upcoming events! I'd love to connect and discuss the latest in
          <th style="width: 120px">Location</th>
       </tr>
    </thead>
-   <tbody>     
-     <tr>
+   <tbody>
+      <tr>
+         <td>PnP Community Demo</td>
+         <td>
+            <a href="#"
+               >Library Quick Links SPFx Web Part</a>
+         </td>
+         <td>21 January, 2027 at 8:30 PM IST</td>
+         <td><span class="location-badge location-online">Online</span></td>
+      </tr>
+      <tr>
          <td>M365 Con 27 - The Microsoft Community Convention</td>
          <td>
             <a href="https://m365con.net/talks/mcp-microsoft-foundry-connecting-ai-agents-to-the-enterprise/"
