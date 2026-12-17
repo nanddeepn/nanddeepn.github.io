@@ -15,8 +15,6 @@ tags:
   - "M365 2026-27"
 last_modified_at: 2026-12-04T00:00:00-00:00
 ---
-# Microsoft Copilot Managed Runtime: Build, Deploy, Secure, and Govern AI-Powered Apps
-
 ## Introduction
 
 Microsoft 365 Copilot is evolving beyond a conversational AI assistant. With capabilities such as Copilot Cowork, Copilot Code, and Copilot Studio, organizations can now build AI-powered applications that interact with business data, automate processes, and help employees complete everyday tasks.
